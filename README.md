@@ -25,11 +25,6 @@
 
 ---
 
-## Screenshots
-
-> _Add screenshots here to showcase Timeline, Document List, Upload Modal, and Settings._
-
----
 
 ## Getting Started
 
